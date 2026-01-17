@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Memories</title>
+<style>
+body{margin:0;font-family:Poppins;background:#e0f4ff;text-align:center}
+.card{
+  background:white;
+  margin:30px auto;
+  padding:30px;
+  max-width:600px;
+  border-radius:25px;
+  animation:pop 1s;
+}
+@keyframes pop{
+  from{transform:scale(.8);opacity:0}
+  to{transform:scale(1)}
+}
+</style>
+</head>
+
+<body>
+<h1>🌸 Forever Memories 🌸</h1>
+<div class="card">Endless laughter 💕</div>
+<div class="card">Late-night talks ✨</div>
+<div class="card">Unforgettable moments 🎈</div>
+<div class="card">A friendship for life 🤍</div>
+</body>
+</html>

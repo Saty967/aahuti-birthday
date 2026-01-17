@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Birthday Message</title>
+<style>
+body{margin:0;font-family:Poppins;background:linear-gradient(135deg,#ffdde1,#cdb4db);text-align:center}
+.box{
+  background:white;
+  margin:50px auto;
+  padding:40px;
+  max-width:800px;
+  border-radius:30px;
+  animation:fade 1.5s;
+}
+@keyframes fade{
+  from{opacity:0;transform:translateY(30px)}
+  to{opacity:1}
+}
+</style>
+</head>
+
+<body>
+<div class="box">
+<h1>💖 Happy Birthday Aahuti 💖</h1>
+<p>
+Happy 21st birthday to my beautiful best friend ✨  
+You are sunshine, strength, laughter, and love all in one.
+Thank you for every memory, every laugh, and every moment.
+<br><br>
+May this year bring happiness, success, and dreams coming true.
+Never forget how deeply loved you are 💕
+</p>
+</div>
+</body>
+</html>
